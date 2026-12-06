@@ -11,7 +11,7 @@ function average(scores) {
 function letter(avg) {
   if (avg < 0 || avg > 100) throw new RangeError('avg must be 0-100');
   if (avg >= 90) return 'A';
-  if (avg >= 85) return 'B';
+  if (avg >= 80) return 'B';
   if (avg >= 70) return 'C';
   if (avg >= 60) return 'D';
   return 'F';
