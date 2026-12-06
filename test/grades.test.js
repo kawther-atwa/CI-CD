@@ -15,3 +15,8 @@ test('letter grades follow the scale', () => {
   assert.equal(letter(80), 'B');
   assert.equal(letter(59.9), 'F');
 });
+
+test('letter throws on out-of-range values', () => {
+  assert.throws(() => letter(-1), /0-100/);
+  assert.throws(() => letter(101), /0-100/);
+});
